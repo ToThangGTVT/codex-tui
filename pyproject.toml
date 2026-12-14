@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codex-tui-sidebar"
+version = "0.1.0"
+description = "An interactive sidebar for Codex CLI in the current terminal"
+readme = "README.md"
+requires-python = ">=3.11"
+
+[project.scripts]
+codex-side = "codex_sidebar.cli:main"
+
+[tool.setuptools]
+packages = ["codex_sidebar"]
